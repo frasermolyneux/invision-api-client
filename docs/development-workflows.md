@@ -7,20 +7,14 @@
 - Format validation: `dotnet format src/MX.InvisionCommunity.slnx --verify-no-changes`
 - Packages emit on build via `GeneratePackageOnBuild` in the package projects.
 
-## .NET 10 focused validation
-- Build package projects for .NET 10:
-  - `dotnet build src/MX.InvisionCommunity.Api.Abstractions/MX.InvisionCommunity.Api.Abstractions.csproj -f net10.0`
-  - `dotnet build src/MX.InvisionCommunity.Api.Client/MX.InvisionCommunity.Api.Client.csproj -f net10.0`
-  - `dotnet build src/MX.InvisionCommunity.Api.Client.Testing/MX.InvisionCommunity.Api.Client.Testing.csproj -f net10.0`
-- Build package projects in Release to generate NuGet packages (includes net10.0 assets for multi-targeted packages):
-  - `dotnet build src/MX.InvisionCommunity.Api.Abstractions/MX.InvisionCommunity.Api.Abstractions.csproj -c Release`
-  - `dotnet build src/MX.InvisionCommunity.Api.Client/MX.InvisionCommunity.Api.Client.csproj -c Release`
-  - `dotnet build src/MX.InvisionCommunity.Api.Client.Testing/MX.InvisionCommunity.Api.Client.Testing.csproj -c Release`
-- Publish .NET 10 client assets:
-  - `dotnet publish src/MX.InvisionCommunity.Api.Client/MX.InvisionCommunity.Api.Client.csproj -f net10.0 -c Release`
+## Framework validation
+- Both package and test projects target `net10.0` and `net11.0`; run the non-integration tests on both frameworks.
+- Build the solution in Release to generate packages containing both framework assets: `dotnet build src/MX.InvisionCommunity.slnx -c Release`.
 
 ## Versioning and releases
 - Versioning uses Nerdbank.GitVersioning (`version.json`), tagging releases as `v<semver>`.
+- The 2.0 release line drops .NET 9 support and supports .NET 10 and 11. Consumers must upgrade their runtime before upgrading these packages.
+- Release MX.Api 3.x with .NET 10 and 11 support first; update the MX.Api package references to the released versions and verify both frameworks before merging this migration. A merge to `main` that changes `src` starts the release workflow automatically.
 - Release automation runs via `release-version-and-tag.yml` then `release-publish-nuget.yml` to publish the abstractions, client, and testing packages and their symbols to NuGet.org.
 - Publishing uses NuGet Trusted Publishing with the `NUGET_USER` repository or `NuGet` environment variable and the `NuGet` GitHub environment.
 

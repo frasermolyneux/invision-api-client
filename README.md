@@ -12,7 +12,7 @@
 - [Architecture Overview](docs/architecture-overview.md) - Client composition, REST endpoints, and telemetry patterns
 
 ## Overview
-REST client library for the Invision Community API packaged as `MX.InvisionCommunity.Api.Client` for .NET 9 and 10. Requests are issued via RestSharp with Basic auth using the API key and serialized through Newtonsoft.Json, with Application Insights dependency telemetry for every call. The DI helper `AddInvisionApiClient` wires typed clients for core, downloads, and forums endpoints plus aggregated access through `IInvisionApiClient`. Nerdbank.GitVersioning in `version.json` drives package versions published through the release workflows.
+REST client library for the Invision Community API packaged as `MX.InvisionCommunity.Api.Client` for .NET 10 and 11. Requests are issued via RestSharp with Basic auth using the API key and serialized through Newtonsoft.Json, with Application Insights dependency telemetry for every call. The DI helper `AddInvisionApiClient` wires typed clients for core, downloads, and forums endpoints plus aggregated access through `IInvisionApiClient`. Nerdbank.GitVersioning in `version.json` drives package versions published through the release workflows.
 
 ## NuGet Packages
 

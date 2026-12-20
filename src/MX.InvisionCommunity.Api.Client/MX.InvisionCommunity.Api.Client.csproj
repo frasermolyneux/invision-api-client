@@ -1,10 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <RootNamespace>MX.InvisionCommunity.Api.Client</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Preserve the explicit patched dependency in the published package. -->
+    <RestoreEnablePackagePruning>false</RestoreEnablePackagePruning>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>MX.InvisionCommunity.Api.Client</PackageId>
     <Product>Molyneux.IO Invision Community</Product>
