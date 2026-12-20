@@ -14,7 +14,7 @@
 ## Versioning and releases
 - Versioning uses Nerdbank.GitVersioning (`version.json`), tagging releases as `v<semver>`.
 - The 2.0 release line drops .NET 9 support and supports .NET 10 and 11. Consumers must upgrade their runtime before upgrading these packages.
-- Release MX.Api 3.x with .NET 10 and 11 support first; update the MX.Api package references to the released versions and verify both frameworks before merging this migration. A merge to `main` that changes `src` starts the release workflow automatically.
+- MX.Api 3.x with .NET 10 and 11 support must be released before this package line; verify both frameworks against the released dependency. A merge to `main` that changes `src` starts the release workflow automatically.
 - Release automation runs via `release-version-and-tag.yml` then `release-publish-nuget.yml` to publish the abstractions, client, and testing packages and their symbols to NuGet.org.
 - Publishing uses NuGet Trusted Publishing with the `NUGET_USER` repository or `NuGet` environment variable and the `NuGet` GitHub environment.
 
