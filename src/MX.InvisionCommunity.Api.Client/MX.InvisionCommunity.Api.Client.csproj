@@ -21,6 +21,7 @@
     <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.1" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
     <PackageReference Include="MX.Api.Client" Version="2.3.104" />
     <PackageReference Include="MX.Api.Abstractions" Version="2.3.104" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
