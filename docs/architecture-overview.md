@@ -1,6 +1,6 @@
 # Architecture Overview
 
-MX.InvisionCommunity.Api.Client is a multi-targeted .NET 9/10 REST client for the Invision Community API. It relies on RestSharp for HTTP calls, Newtonsoft.Json for payload handling, and Application Insights for dependency telemetry.
+MX.InvisionCommunity.Api.Client is a multi-targeted .NET 10/11 REST client for the Invision Community API. It relies on RestSharp for HTTP calls, Newtonsoft.Json for payload handling, and Application Insights for dependency telemetry.
 
 ## Composition
 - `InvisionApiClientOptions` requires `BaseUrl` and `ApiKey` (and optional `ApiPathPrefix`) to create a `RestClient` with Basic auth for every request.
