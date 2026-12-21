@@ -21,7 +21,7 @@
 
 ## CI/CD workflows
 - `build-and-test.yml` builds and runs the repository test projects on changes.
-- `pr-verify.yml` validates pull requests.
+- `pr-verify.yml` validates non-draft pull requests on `opened`, `synchronize`, `reopened`, and `ready_for_review`. Adding or removing labels neither starts a run nor cancels one in progress.
 - `codequality.yml` runs static analysis.
 - `dependabot-automerge.yml` manages bot updates.
 - `release-version-and-tag.yml` and `release-publish-nuget.yml` manage version bumps and NuGet publishing.
