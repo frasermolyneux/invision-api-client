@@ -1,6 +1,7 @@
 # Development Workflows
 
 ## Local build and test
+- The dev container uses .NET 11 with SDK 11.0.101 and the .NET 10 SDK and runtime.
 - Restore/build: `dotnet build src/MX.InvisionCommunity.slnx`
 - Validate non-integration tests: `dotnet test src/MX.InvisionCommunity.slnx --filter "FullyQualifiedName!~IntegrationTests"`
 - Optional targeted test: `dotnet test src/MX.InvisionCommunity.slnx --filter "FullyQualifiedName~MyTestClass.MyTestMethod"`
