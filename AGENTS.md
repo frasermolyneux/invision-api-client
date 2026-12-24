@@ -1,5 +1,7 @@
 # invision-api-client
 
+Follow the shared [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md). Repository-specific exceptions are listed below.
+
 Multi-target .NET REST client for the Invision Community API. It publishes abstractions, client implementation, and consumer testing-helper packages.
 
 ## Locations
